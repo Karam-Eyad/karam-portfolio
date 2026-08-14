@@ -1,0 +1,21 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' width='1024' height='1024' viewBox='0 0 1024 1024' fill='none'>
+  <rect width='1024' height='1024' fill='#F3EBDD'/>
+  <rect x='24' y='24' width='976' height='976' rx='28' fill='#EFE2CF' stroke='rgba(30,20,10,0.14)'/>
+  <circle cx='799' cy='225' r='92' fill='#D96B4C' fill-opacity='0.16'/>
+  <circle cx='287' cy='737' r='133' fill='#D96B4C' fill-opacity='0.10'/>
+  <path d='M48 635 C 246 348, 584 870, 972 471' stroke='#8C8173' stroke-width='2' stroke-dasharray='4 10' opacity='0.55'/>
+  <g stroke='#1A1713' stroke-width='1.5' opacity='0.45'>
+    <path d='M72 72h34M72 72v34'/>
+    <path d='M952 72h-34M952 72v34'/>
+    <path d='M72 952h34M72 952v-34'/>
+    <path d='M952 952h-34M952 952v-34'/>
+  </g>
+  <g fill='#6F665A' opacity='0.28'>
+    <circle cx='164' cy='184' r='2.2'/><circle cx='195' cy='225' r='2.2'/><circle cx='225' cy='184' r='2.2'/>
+    <circle cx='768' cy='840' r='2.2'/><circle cx='799' cy='881' r='2.2'/><circle cx='829' cy='840' r='2.2'/>
+  </g>
+  <text x='68' y='225' font-family='Inter, Arial, sans-serif' font-size='33' fill='#1A1713' font-weight='700' letter-spacing='1.2'>PLATE hero</text>
+  <text x='68' y='259' font-family='IBM Plex Mono, monospace' font-size='15' fill='#6F665A' letter-spacing='2'>1024×1024 · 1:1 · CROWDIX</text>
+  <text x='68' y='532' font-family='Playfair Display, Georgia, serif' font-size='72' fill='#1A1713' font-style='italic'>Placeholder</text>
+  <text x='68' y='574' font-family='Inter, Arial, sans-serif' font-size='20' fill='#6F665A'>Editorial collage slot reserved for Crowdix imagery.</text>
+</svg>

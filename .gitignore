@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.vite/
+*.log
+build_log.txt
+build_stdout.txt
+build_stderr.txt
+build_local_log.txt
+node_version.txt
+.DS_Store
+
+# raw/private source files
+Karam_Alhams_CV_EN.docx
+WhatsApp Image*.jpeg
+*.pdf
+
+# duplicate generated asset folders
+assets/assets/
+crowdix_portfolio_assets/
+
+new founders Pics/
