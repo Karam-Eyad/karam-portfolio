@@ -11,6 +11,11 @@ if (!founder) throw new Error("Unknown founder page.");
 const firstName = founder.name.split(" ")[0];
 const esc = (value) => String(value).replace(/[&<>'"]/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" })[character]);
 
+const arrowIcon = (direction = "up-right") => {
+  const d = direction === "down-right" ? "M7 7 17 17M17 9v8H9" : "M7 17 17 7M9 7h8v8";
+  return `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${d}" /></svg>`;
+};
+
 const skillGroups = founder.skillGroups.map((group) => `
   <article class="skill-group" data-stagger-item>
     <h3>${esc(group.title)}</h3>
@@ -39,12 +44,12 @@ const contactLinks = `
     <a class="contact-link" href="${esc(founder.contact.phoneHref)}">
       <span class="contact-link__label">Call ${esc(firstName)}</span>
       <strong>${esc(founder.contact.phone)}</strong>
-      <span class="contact-link__arrow" aria-hidden="true">↗</span>
+      <span class="contact-link__arrow" aria-hidden="true">${arrowIcon("up-right")}</span>
     </a>
     <a class="contact-link" href="mailto:${esc(founder.contact.email)}">
       <span class="contact-link__label">Email ${esc(firstName)}</span>
       <strong>${esc(founder.contact.email)}</strong>
-      <span class="contact-link__arrow" aria-hidden="true">↗</span>
+      <span class="contact-link__arrow" aria-hidden="true">${arrowIcon("up-right")}</span>
     </a>
   </div>
 `;
@@ -82,7 +87,7 @@ document.getElementById("founder-page").innerHTML = `
           <p class="credential-badge" data-intro>${esc(founder.role)}</p>
           <p class="hero-subtitle" data-intro>${esc(founder.subtitle)}</p>
           <div class="hero-actions" data-intro>
-            <a class="button button--primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+            <a class="button button--primary" href="#projects">Explore projects <span class="button-arrow" aria-hidden="true">${arrowIcon("down-right")}</span></a>
             <a class="button button--secondary" href="#contact">Get in touch</a>
           </div>
         </section>
@@ -145,7 +150,7 @@ document.getElementById("founder-page").innerHTML = `
                 <h2><span data-cta-word>Let's</span> <span data-cta-word>build</span> <span data-cta-word>something</span> <em><span data-cta-word>together.</span></em></h2>
                 <p data-cta-copy>Bring the idea — I'll help turn it into a clear, practical digital plan.</p>
                 ${contactLinks}
-                <a class="button button--light" href="mailto:${esc(founder.contact.email)}" data-cta-copy>Email ${esc(firstName)} <span class="button-arrow" aria-hidden="true">↗</span></a>
+                <a class="button button--light" href="mailto:${esc(founder.contact.email)}" data-cta-copy>Email ${esc(firstName)} <span class="button-arrow" aria-hidden="true">${arrowIcon("up-right")}</span></a>
               </div>
             </div>
           </section>
